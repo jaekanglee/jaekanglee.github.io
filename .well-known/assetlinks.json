@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.handle_all_urls","delegate_permission/common.get_login_cred"],"target":{"namespace":"android_app","package_name":"com.ppizil.prfpoc","sha256_cert_fingerprints":["40:39:59:80:bb:7c:39:25:3b:f1:66:2c:2e:f2:0f:bd:9e:c0:20:16:1c:e9:c8:e2:01:7d:6b:51:bf:c0:c0:f4"]}}]
